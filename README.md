@@ -5,7 +5,7 @@
 <h1 align="center">Youssef Al-Shammari | 2usi5</h1>
 
 <p align="center">
-  <strong>Cybersecurity Student · Full-Stack Developer · Hardware Specialist</strong>
+  <strong>Cybersecurity Student · Full-Stack Developer · Dart &amp; Flutter Application Developer · Hardware Specialist</strong>
 </p>
 
 <p align="center">
