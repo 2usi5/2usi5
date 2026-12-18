@@ -111,6 +111,9 @@ http://localhost:8000/Youssef%20Al-Shammari%20Store
 
 I completed a cybersecurity fundamentals certification from Hackviser, with practical training in network and service scanning, databases, and ethical hacking concepts.
 
+
+I also completed **Hacker Holidays**, a 14-day hands-on cybersecurity experience issued by TryHackMe. The program covered OSINT, web hacking, digital forensics, cloud security, API security, and AI in security. The certificate was issued on **12 August 2026**.
+
 ## Team Cyber
 
 I lead a technical team in Basra focused on cybersecurity, tool development, networking, technical support, and hardware maintenance.
