@@ -67,6 +67,24 @@ An Android prototype written in Kotlin that checks basic security indicators suc
 
 An older, simplified store prototype kept for comparison and reference.
 
+### Falcon Tek
+
+A security-focused application designed to help protect devices and improve account safety. Its planned and developed capabilities include security alerts for signs of compromise affecting email, social-media, or other online accounts; password-strength testing; suspicious-link analysis; network scanning; and device-security checks.
+
+- Focus: Device protection, account-security awareness, password testing, link analysis, network inspection, and security alerts.
+
+### Falcon Chat
+
+A messaging application designed for private and convenient communication. It provides a chat experience with features inspired by modern messaging platforms, including Telegram-like communication concepts, while following its own application design and identity.
+
+- Focus: User-to-user messaging, chat experience, and a modern communication interface.
+
+### DashboardYF
+
+A dashboard and marketplace-management application with two user paths. Users can register as store owners to create and manage their stores and dashboards, or as customers to browse the stores published on the platform.
+
+- Focus: Store dashboards, merchant registration, customer browsing, published storefronts, and marketplace organization.
+
 ## Run Locally
 
 The store does not require a backend or external packages:
