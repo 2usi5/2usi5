@@ -57,6 +57,10 @@ A browser-based computer store that starts in English and supports Arabic. It in
 
 > Main file: `Youssef Al-Shammari Store`
 
+### Falcon Tek Store
+
+A full e-commerce system developed for online product browsing, shopping, and store operations.
+
 ### Security Guard App
 
 An Android prototype written in Kotlin that checks basic security indicators such as common phishing terms, password strength, suspicious link keywords, installed applications, and Wi-Fi status.
@@ -111,6 +115,8 @@ http://localhost:8000/Youssef%20Al-Shammari%20Store
 
 I completed a cybersecurity fundamentals certification from Hackviser, with practical training in network and service scanning, databases, and ethical hacking concepts.
 
+The training also included network scanning and enumeration with Nmap, identifying open ports and running services, working with databases and SQL queries, and understanding white-hat, gray-hat, and black-hat hacker types.
+
 
 I also completed **Hacker Holidays**, a 14-day hands-on cybersecurity experience issued by TryHackMe. The program covered OSINT, web hacking, digital forensics, cloud security, API security, and AI in security. The certificate was issued on **12 August 2026**.
 
@@ -118,14 +124,28 @@ I also completed **Hacker Holidays**, a 14-day hands-on cybersecurity experience
 
 I lead a technical team in Basra focused on cybersecurity, tool development, networking, technical support, and hardware maintenance.
 
-- i9gkc — Security research partner and tool development.
-- Khalil — Network specialist.
-- Ahmed Hazem — Cybersecurity.
-- Ali Fadel — Technical support.
-- Hussein Alaa — Hardware programming.
-- Alaa Jabbar — Media and maintenance.
+The team is also known as **Team Saber in Cyber**, a technical alliance led from Basra for cybersecurity learning, security research, software development, networking, and technical support.
+
+- i9gkc — Security research partner and co-learner (`i9gkc`), focused on penetration testing and tool development.
+- Khalil — Network specialist (`ursj_`).
+- Ahmed Hazem — Cybersecurity (`ax0_iq`).
+- Ali Fadel — Technical support (`as.95r`).
+- Hussein Alaa — Hardware programming (`56t.rt`).
+- Alaa Jabbar — Media and maintenance (`a.04b`).
 - Murtadha Asaad (`cq8ik1`) — Software development and field support.
 - Haider Ibrahim (`cys7h`) — Software development and field support.
+
+## Physical Base and Operations
+
+- **Headquarters:** Max Phone (ماكس فون).
+- **Owner:** Eng. Ali Fadel (`as.95r`).
+- **Team role:** The official field headquarters where the team collaborates on cybersecurity operations, hardware, software maintenance, and technical support.
+- **Specialty:** Smartphone hardware and software maintenance.
+- **Location:** Iraq, Basra, Al-Jumhouriya — Offices Street (شارع المكاتب).
+
+## Beyond Coding
+
+I am also a professional and enthusiast of shooter games, with strategic gameplay experience in **Rainbow Six Siege**. I share my technology journey and projects on Instagram at [@2usi5](https://instagram.com/2usi5).
 
 ## Contact
 
